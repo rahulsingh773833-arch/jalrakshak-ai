@@ -1,0 +1,28 @@
+{
+  "name": "jalrakshak-ai",
+  "private": true,
+  "version": "5.0.1-dev",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test",
+    "backup:data": "node scripts/backup-data.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.172.0",
+    "lucide-react": "^0.468.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "pdfjs-dist": "6.4.299",
+    "tesseract.js": "^7.0.0",
+    "mammoth": "^1.12.3",
+    "maplibre-gl": "6.16.0"
+  },
+  "devDependencies": {},
+  "description": "JalRakshak AI \u2014 environmental water intelligence with a Tavily web-search and OpenAlex scientific research assistant"
+}
